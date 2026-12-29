@@ -1,0 +1,20 @@
+{
+  "name": "chaoxing-cua-automation",
+  "version": "1.0.0",
+  "description": "Agent Skill and CUA helper scripts for Chaoxing video task points and chapter quizzes",
+  "type": "module",
+  "main": "scripts/chaoxing_cua.mjs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/njb521/chaoxing-cua-automation.git"
+  },
+  "keywords": [
+    "chaoxing",
+    "skill",
+    "computer-use",
+    "cua",
+    "uia",
+    "automation"
+  ]
+}
